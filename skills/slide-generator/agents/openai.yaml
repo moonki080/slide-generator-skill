@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slide Generator"
+  short_description: "Plan and build polished slide decks"
+  default_prompt: "Use $slide-generator to turn this brief into a structured, polished slide deck."
